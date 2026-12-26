@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1798114186347,
+      "tag": "0000_create_nova_core",
+      "breakpoints": true
+    }
+  ]
+}
